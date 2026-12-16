@@ -1,0 +1,8 @@
+<!-- SOC-004: portfolio excerpt; not a full manager configuration. -->
+<group name="soc_lab,">
+  <rule id="100100" level="3">
+    <decoded_as>json</decoded_as>
+    <field name="lab_marker">^SOC_TRAINING$</field>
+    <description>SOC lab training marker</description>
+  </rule>
+</group>

@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="535pt" height="896pt" viewBox="0.00 0.00 535.40 896.40">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(25.2 871.2)">
+<title>SOC</title>
+<polygon fill="#f6f8fb" stroke="transparent" points="-25.2,25.2 -25.2,-871.2 510.2,-871.2 510.2,25.2 -25.2,25.2"/>
+<text text-anchor="middle" x="242.5" y="-830" font-family="DejaVu Sans" font-size="15.00" fill="#14263c">SOC HOME LAB  |  Manager-only architecture</text>
+<text text-anchor="middle" x="242.5" y="-813" font-family="DejaVu Sans" font-size="15.00" fill="#14263c">Local analysis • No Dashboard or Indexer • Local backups only</text>
+<g id="clust1" class="cluster">
+<title>cluster_host</title>
+<path fill="#edf2f8" stroke="#a4b6cc" d="M53.5,-8C53.5,-8 431.5,-8 431.5,-8 437.5,-8 443.5,-14 443.5,-20 443.5,-20 443.5,-784 443.5,-784 443.5,-790 437.5,-796 431.5,-796 431.5,-796 53.5,-796 53.5,-796 47.5,-796 41.5,-790 41.5,-784 41.5,-784 41.5,-20 41.5,-20 41.5,-14 47.5,-8 53.5,-8"/>
+<text text-anchor="middle" x="217" y="-781.6" font-family="DejaVu Sans" font-size="13.00" fill="#14263c">ONE PHYSICAL LAPTOP  |  Local lab trust boundary</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_windows</title>
+<path fill="#e1edf7" stroke="#a7c0d5" d="M101.5,-570C101.5,-570 381.5,-570 381.5,-570 387.5,-570 393.5,-576 393.5,-582 393.5,-582 393.5,-742 393.5,-742 393.5,-748 387.5,-754 381.5,-754 381.5,-754 101.5,-754 101.5,-754 95.5,-754 89.5,-748 89.5,-742 89.5,-742 89.5,-582 89.5,-582 89.5,-576 95.5,-570 101.5,-570"/>
+<text text-anchor="middle" x="193" y="-740.4" font-family="DejaVu Sans" font-size="12.00" fill="#14263c">WINDOWS HOST  |  Windows 11</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_ubuntu</title>
+<path fill="#e3f0e9" stroke="#9bbeae" d="M73.5,-202C73.5,-202 393.5,-202 393.5,-202 399.5,-202 405.5,-208 405.5,-214 405.5,-214 405.5,-463 405.5,-463 405.5,-469 399.5,-475 393.5,-475 393.5,-475 73.5,-475 73.5,-475 67.5,-475 61.5,-469 61.5,-463 61.5,-463 61.5,-214 61.5,-214 61.5,-208 67.5,-202 73.5,-202"/>
+<text text-anchor="middle" x="233.5" y="-461.4" font-family="DejaVu Sans" font-size="12.00" fill="#14263c">UBUNTU SERVER VM  |  VirtualBox · 3 GB RAM · 2 vCPU</text>
+</g>
+
+<g id="node1" class="node">
+<title>security</title>
+<path fill="#ffffff" stroke="#b7c6d8" stroke-width="1.3" d="M365.5,-717C365.5,-717 263.5,-717 263.5,-717 257.5,-717 251.5,-711 251.5,-705 251.5,-705 251.5,-687 251.5,-687 251.5,-681 257.5,-675 263.5,-675 263.5,-675 365.5,-675 365.5,-675 371.5,-675 377.5,-681 377.5,-687 377.5,-687 377.5,-705 377.5,-705 377.5,-711 371.5,-717 365.5,-717"/>
+<text text-anchor="middle" x="314.5" y="-699.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Windows Security</text>
+<text text-anchor="middle" x="314.5" y="-687.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Event Log</text>
+</g>
+
+<g id="node3" class="node">
+<title>agent</title>
+<path fill="#d5e9f8" stroke="#608bae" stroke-width="1.3" d="M219,-628C219,-628 142,-628 142,-628 136,-628 130,-622 130,-616 130,-616 130,-598 130,-598 130,-592 136,-586 142,-586 142,-586 219,-586 219,-586 225,-586 231,-592 231,-598 231,-598 231,-616 231,-616 231,-622 225,-628 219,-628"/>
+<text text-anchor="middle" x="180.5" y="-610.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Wazuh Agent</text>
+<text text-anchor="middle" x="180.5" y="-598.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Agent 001</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>security-&gt;agent</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M251.3,-696C237.16,-696 226.25,-696 226.25,-696 226.25,-696 226.25,-635.09 226.25,-635.09"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="228.7,-635.09 226.25,-628.09 223.8,-635.09 228.7,-635.09"/>
+</g>
+
+<g id="node9" class="node">
+<title>evidence</title>
+<path fill="#fff8e9" stroke="#d5b475" stroke-width="1.3" d="M274,-70C274,-70 87,-70 87,-70 81,-70 75,-64 75,-58 75,-58 75,-40 75,-40 75,-34 81,-28 87,-28 87,-28 274,-28 274,-28 280,-28 286,-34 286,-40 286,-40 286,-58 286,-58 286,-64 280,-70 274,-70"/>
+<text text-anchor="middle" x="180.5" y="-52.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Private evidence &amp; local backups</text>
+<text text-anchor="middle" x="180.5" y="-40.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">EVTX · JSONL · SHA256 · reports</text>
+</g>
+
+<g id="edge9" class="edge">
+<title>security-&gt;evidence</title>
+<path fill="none" stroke="#8594a7" stroke-width="1.5" stroke-dasharray="5,2" d="M281.75,-674.84C281.75,-674.84 281.75,-77.32 281.75,-77.32"/>
+<polygon fill="#8594a7" stroke="#8594a7" stroke-width="1.5" points="284.2,-77.32 281.75,-70.32 279.3,-77.32 284.2,-77.32"/>
+</g>
+
+<g id="node2" class="node">
+<title>sysmon</title>
+<path fill="#ffffff" stroke="#b7c6d8" stroke-width="1.3" d="M209.5,-717C209.5,-717 117.5,-717 117.5,-717 111.5,-717 105.5,-711 105.5,-705 105.5,-705 105.5,-687 105.5,-687 105.5,-681 111.5,-675 117.5,-675 117.5,-675 209.5,-675 209.5,-675 215.5,-675 221.5,-681 221.5,-687 221.5,-687 221.5,-705 221.5,-705 221.5,-711 215.5,-717 209.5,-717"/>
+<text text-anchor="middle" x="163.5" y="-699.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Sysmon</text>
+<text text-anchor="middle" x="163.5" y="-687.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Operational Log</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>sysmon-&gt;agent</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M175.75,-674.91C175.75,-674.91 175.75,-635.25 175.75,-635.25"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="178.2,-635.25 175.75,-628.25 173.3,-635.25 178.2,-635.25"/>
+</g>
+
+<g id="node4" class="node">
+<title>link</title>
+<path fill="#f8fafc" stroke="#9bb0c6" stroke-width="1.3" d="M246,-539C246,-539 115,-539 115,-539 109,-539 103,-533 103,-527 103,-527 103,-497 103,-497 103,-491 109,-485 115,-485 115,-485 246,-485 246,-485 252,-485 258,-491 258,-497 258,-497 258,-527 258,-527 258,-533 252,-539 246,-539"/>
+<text text-anchor="middle" x="180.5" y="-521.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Private host-only link</text>
+<text text-anchor="middle" x="180.5" y="-509.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">TCP 1514: event traffic</text>
+<text text-anchor="middle" x="180.5" y="-497.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">TCP 1515: enrollment</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>agent-&gt;link</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-585.92C180.5,-585.92 180.5,-546.17 180.5,-546.17"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-546.17 180.5,-539.17 178.05,-546.17 182.95,-546.17"/>
+</g>
+
+<g id="node5" class="node">
+<title>firewall</title>
+<path fill="#f6fbf8" stroke="#7ba590" stroke-width="1.3" d="M250,-438C250,-438 111,-438 111,-438 105,-438 99,-432 99,-426 99,-426 99,-408 99,-408 99,-402 105,-396 111,-396 111,-396 250,-396 250,-396 256,-396 262,-402 262,-408 262,-408 262,-426 262,-426 262,-432 256,-438 250,-438"/>
+<text text-anchor="middle" x="180.5" y="-420.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">UFW firewall</text>
+<text text-anchor="middle" x="180.5" y="-408.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Restricted inbound rules</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>link-&gt;firewall</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-484.78C180.5,-484.78 180.5,-445.19 180.5,-445.19"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-445.19 180.5,-438.19 178.05,-445.19 182.95,-445.19"/>
+</g>
+
+<g id="node6" class="node">
+<title>manager</title>
+<path fill="#cfe8d9" stroke="#649b7a" stroke-width="1.3" d="M258,-349C258,-349 103,-349 103,-349 97,-349 91,-343 91,-337 91,-337 91,-319 91,-319 91,-313 97,-307 103,-307 103,-307 258,-307 258,-307 264,-307 270,-313 270,-319 270,-319 270,-337 270,-337 270,-343 264,-349 258,-349"/>
+<text text-anchor="middle" x="180.5" y="-331.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Wazuh Manager</text>
+<text text-anchor="middle" x="180.5" y="-319.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Decoders + detection rules</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>firewall-&gt;manager</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-395.91C180.5,-395.91 180.5,-356.25 180.5,-356.25"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-356.25 180.5,-349.25 178.05,-356.25 182.95,-356.25"/>
+</g>
+
+<g id="node7" class="node">
+<title>alerts</title>
+<path fill="#f6fbf8" stroke="#7ba590" stroke-width="1.3" d="M234.5,-260C234.5,-260 126.5,-260 126.5,-260 120.5,-260 114.5,-254 114.5,-248 114.5,-248 114.5,-230 114.5,-230 114.5,-224 120.5,-218 126.5,-218 126.5,-218 234.5,-218 234.5,-218 240.5,-218 246.5,-224 246.5,-230 246.5,-230 246.5,-248 246.5,-248 246.5,-254 240.5,-260 234.5,-260"/>
+<text text-anchor="middle" x="180.5" y="-242.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Local alert storage</text>
+<text text-anchor="middle" x="180.5" y="-230.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">alerts.json</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>manager-&gt;alerts</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-306.91C180.5,-306.91 180.5,-267.25 180.5,-267.25"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-267.25 180.5,-260.25 178.05,-267.25 182.95,-267.25"/>
+</g>
+
+<g id="node8" class="node">
+<title>analyst</title>
+<path fill="#fff8e9" stroke="#d5b475" stroke-width="1.3" d="M265.5,-171C265.5,-171 95.5,-171 95.5,-171 89.5,-171 83.5,-165 83.5,-159 83.5,-159 83.5,-129 83.5,-129 83.5,-123 89.5,-117 95.5,-117 95.5,-117 265.5,-117 265.5,-117 271.5,-117 277.5,-123 277.5,-129 277.5,-129 277.5,-159 277.5,-159 277.5,-165 271.5,-171 265.5,-171"/>
+<text text-anchor="middle" x="180.5" y="-153.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">SOC analyst workflow</text>
+<text text-anchor="middle" x="180.5" y="-141.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">PowerShell / Ubuntu CLI</text>
+<text text-anchor="middle" x="180.5" y="-129.2" font-family="DejaVu Sans" font-size="11.00" fill="#14263c">Triage · correlation · reporting</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>alerts-&gt;analyst</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-217.92C180.5,-217.92 180.5,-178.17 180.5,-178.17"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-178.17 180.5,-171.17 178.05,-178.17 182.95,-178.17"/>
+</g>
+
+<g id="edge8" class="edge">
+<title>analyst-&gt;evidence</title>
+<path fill="none" stroke="#326a91" stroke-width="1.5" d="M180.5,-116.78C180.5,-116.78 180.5,-77.19 180.5,-77.19"/>
+<polygon fill="#326a91" stroke="#326a91" stroke-width="1.5" points="182.95,-77.19 180.5,-70.19 178.05,-77.19 182.95,-77.19"/>
+</g>
+</g>
+</svg>

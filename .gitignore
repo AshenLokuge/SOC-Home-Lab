@@ -1,0 +1,59 @@
+# SOC Home Lab - public portfolio allowlist
+# Ignore new files by default. Review new public files before allowing them.
+*
+!/.gitignore
+!/README.md
+
+# Architecture
+!/Architecture/
+!/Architecture/SOC-Home-Lab-Architecture.png
+!/Architecture/SOC-Home-Lab-Architecture.svg
+
+# Case-Studies
+!/Case-Studies/
+!/Case-Studies/SOC-002-Portfolio-Case-Study.docx
+!/Case-Studies/SOC-003-Portfolio-Case-Study.docx
+!/Case-Studies/SOC-004-Portfolio-Case-Study.docx
+!/Case-Studies/SOC-005-Portfolio-Case-Study.docx
+!/Case-Studies/SOC-006-Portfolio-Case-Study.docx
+
+# Detection-Rules
+!/Detection-Rules/
+!/Detection-Rules/Detection-Rule-Test-Results.csv
+!/Detection-Rules/local_rules.xml
+!/Detection-Rules/README.md
+!/Detection-Rules/SOC-Detection-Engineering.docx
+!/Detection-Rules/test-events.jsonl
+
+# Documentation
+!/Documentation/
+!/Documentation/SOC-Evidence-Register-v2.0.docx
+!/Documentation/SOC-Technical-Setup-Documentation.docx
+
+# Reports
+!/Reports/
+!/Reports/SOC-Home-Lab-Final-Project-Report.docx
+
+# Screenshots
+!/Screenshots/
+!/Screenshots/01-VM-Configuration.png
+!/Screenshots/01a-VM-RAM.png
+!/Screenshots/01b-VM-CPU.png
+!/Screenshots/01c-VM-NAT.png
+!/Screenshots/02-Wazuh-Manager-Active.png
+!/Screenshots/03-Windows-Agent-Active.png
+!/Screenshots/04-Sysmon-Events.png
+!/Screenshots/05-Authentication-Detection.png
+!/Screenshots/06-Custom-Detection-Rule.png
+!/Screenshots/07-Positive-Rule-Test.png
+!/Screenshots/08-Negative-Rule-Test.png
+!/Screenshots/09-Incident-Investigation.png
+!/Screenshots/10-Backup-Verification.png
+!/Screenshots/10a-Ubuntu-Backup-Verification.png
+!/Screenshots/11-Recovery-Validation.png
+!/Screenshots/11a-Windows-Recovery-Validation.png
+!/Screenshots/12-Final-Detection-Test.png
+!/Screenshots/12a-Final-Wazuh-Alerts.png
+!/Screenshots/12b-Wazuh-Creation-Correlation.png
+!/Screenshots/12c-Wazuh-Deletion-Correlation.png
+!/Screenshots/13-Final-Snapshot.png

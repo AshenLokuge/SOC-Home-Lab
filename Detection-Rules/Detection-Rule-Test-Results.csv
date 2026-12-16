@@ -1,0 +1,9 @@
+﻿test_id,test_mode,jsonl_line,input_field,input_value,expected_result,observed_result,status,ingestion_evidence,notes
+TC-001,offline_logtest,1,lab_marker,SOC_TRAINING,Match rule 100100,Rule 100100 matched (level 3),PASS,Not applicable (offline test),"Historical SOC-004 report, section 04; not rerun."
+TC-002,offline_logtest,2,lab_marker,NORMAL,No match for rule 100100,No rule 100100 match,PASS,Not applicable (offline test),"Historical SOC-004 report, section 04; not rerun."
+TC-003,offline_logtest,3,lab_marker,SOC_TRAINING_TEST,No match for rule 100100,No rule 100100 match,PASS,Not applicable (offline test),"Historical SOC-004 report, section 04; not rerun."
+TC-004,offline_logtest,4,message,SOC_TRAINING,No match for rule 100100,No rule 100100 match,PASS,Not applicable (offline test),"Historical SOC-004 report, section 04; not rerun."
+SOC004-LIVE-001,live_manager_local,5,lab_marker,SOC_TRAINNING,No custom alert,No custom alert observed,OBSERVED_NO_ALERT_INGESTION_UNVERIFIED,Not independently verified,"Historical SOC-004 report, section 05; not rerun. Original typing error retained as a nonmatching sample. Archive logging disabled; negative event ingestion not independently verified."
+SOC004-LIVE-002,live_manager_local,6,lab_marker,SOC_TRAINING,Match rule 100100,Rule 100100 alert (level 3),PASS,Confirmed by matching alert,"Historical SOC-004 report, section 05; not rerun. Representative alert timestamp: 2026-12-09T19:58:11.547Z (agent 000)."
+SOC004-LIVE-003,live_manager_local,7,lab_marker,NORMAL,No custom alert,No custom alert observed,OBSERVED_NO_ALERT_INGESTION_UNVERIFIED,Not independently verified,"Historical SOC-004 report, section 05; not rerun. Archive logging disabled; negative event ingestion not independently verified."
+SOC004-LIVE-004,live_manager_local,8,lab_marker,SOC_TRAINING,Match rule 100100,Rule 100100 alert,PASS,Confirmed by matching alert,"Historical SOC-004 report, section 05; not rerun."
